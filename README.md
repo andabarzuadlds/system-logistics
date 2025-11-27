@@ -89,3 +89,8 @@ Si necesitas inspiración o guía para un sistema propio, puedes observar la arq
 📌 Uso estrictamente restringido
 Este repositorio es solo para visualización por parte de terceros.
 El código, la estructura y las ideas contenidas aquí no pueden ser utilizadas, copiadas ni modificadas sin autorización expresa del autor.
+
+📚 Documentación
+Para más información sobre las tecnologías clave utilizadas en este proyecto, consulta su documentación del proyecto:
+
+https://deepwiki.com/andabarzuadlds/system-logistics
